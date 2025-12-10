@@ -17,12 +17,18 @@ python-multipart==0.0.6
 cryptography==42.0.0
 pyotp==2.9.0
 
-# AI & ML
+# AI & ML - Multi-provider support
+openai==1.12.0
+anthropic==0.18.0
+google-generativeai==0.4.0
+
+# Optional: LangChain for advanced agent workflows
 langchain==0.1.4
 langchain-openai==0.0.5
 langchain-anthropic==0.0.1
-openai==1.10.0
-anthropic==0.8.1
+langchain-google-genai==0.0.6
+
+# Embeddings & Vector Search
 sentence-transformers==2.3.1
 faiss-cpu==1.7.4
 
@@ -48,7 +54,6 @@ numpy==1.26.3
 pytest==7.4.4
 pytest-asyncio==0.23.3
 pytest-cov==4.1.0
-httpx==0.26.0
 
 # Development
 black==24.1.1
